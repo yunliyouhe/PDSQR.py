@@ -1,0 +1,37 @@
+{
+  "data_dir": "data/PRSA_Data_20130301-20170228",
+  "output_dir": "results",
+  "taus": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "epsilons": [
+    0.5,
+    1.0,
+    5.0
+  ],
+  "bootstrap_resamples": 200,
+  "random_seed": 20240901,
+  "train_end": "2016-09-01",
+  "covariates": [
+    "TEMP",
+    "DEWP",
+    "PRES",
+    "WSPM",
+    "RAIN",
+    "sin_h",
+    "cos_h"
+  ],
+  "covariate_names": [
+    "Intercept",
+    "Temperature",
+    "Dew point",
+    "Pressure",
+    "Wind speed",
+    "Precipitation",
+    "sin(2*pi*h/24)",
+    "cos(2*pi*h/24)"
+  ],
+  "mu": 1.0
+}
